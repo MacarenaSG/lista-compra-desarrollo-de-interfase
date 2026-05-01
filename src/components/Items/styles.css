@@ -1,0 +1,40 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eff6ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.item-info span {
+  font-size: 17px;
+}
+
+.item-bought span {
+  text-decoration: line-through;
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.delete-button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background-color: #dc2626;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #991b1b;
+}

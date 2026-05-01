@@ -1,0 +1,36 @@
+.add-container {
+  margin-top: 25px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #bfdbfe;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.add-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.add-form button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-form button:hover {
+  background-color: #1e40af;
+}
